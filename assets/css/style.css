@@ -671,6 +671,31 @@ h3 {
 }
 .schedule-table tr.break .col-time { color: #64748b; font-weight: 500; }
 .schedule-table tr.break td:last-child { color: #475569; }
+.schedule-table tr.has-papers td { vertical-align: top; }
+.schedule-papers {
+  list-style: none;
+  margin: 10px 0 0;
+  padding: 2px 0 2px 12px;
+  border-left: 2px solid rgba(59, 130, 246, 0.35);
+}
+.schedule-papers li + li { margin-top: 10px; }
+.schedule-paper-title {
+  display: block;
+  font-size: 15px;
+  font-weight: 500;
+  font-style: italic;
+  color: #334155;
+  text-decoration: none;
+}
+a.schedule-paper-title:hover { text-decoration: underline; text-underline-offset: 3px; }
+.schedule-paper-authors {
+  display: block;
+  margin-top: 2px;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.45;
+  color: #475569;
+}
 
 /* ── Accepted papers — styled after the Speakers/Organizers person-card
    treatment: dark gradient card, subtle border, hover lift. ── */

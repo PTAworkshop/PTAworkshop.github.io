@@ -2,22 +2,29 @@
   event: "Opening remarks"
   type: break
 - time: "8:40–9:10"
-  event: "Invited talk: Sherry Yang"
+  event: "Invited talk by Sherry Yang"
   type: talk
 - time: "9:10–9:40"
-  event: "Invited talk: Adam White"
+  event: "Invited talk by Adam White"
   type: talk
 - time: "9:40–10:10"
-  event: "Oral papers × 2"
+  event: "Oral presentation 1"
   type: session
+  papers:
+    - title: "Task Inference Beyond Least Squares in Behavioral Foundation Model"
+      authors: "Kuan-Hsun Tu, Chien-Sheng Chiang, Hsin-Wei Chen, Tsung-Wei Ke"
+      url: "https://openreview.net/forum?id=dftEqlt7a6"
+    - title: "Adaptive Behavioral Foundation Models: Continual Training from Reward-Free Experience"
+      authors: "Akash Karthikeyan, Tianwei Ni, Pierre-Luc Bacon"
+      url: "https://openreview.net/forum?id=lLKfab1jom"
 - time: "10:10–10:30"
   event: "Coffee break"
   type: break
 - time: "10:30–11:00"
-  event: "Invited talk: Benjamin Eysenbach (virtual)"
+  event: "Invited talk by Benjamin Eysenbach (virtual)"
   type: talk
 - time: "11:00–11:30"
-  event: "Invited talk: Fabio Ramos"
+  event: "Invited talk by Fabio Ramos"
   type: talk
 - time: "11:30–12:15"
   event: "Poster session 1 + coffee break"
@@ -26,13 +33,13 @@
   event: "Lunch break"
   type: break
 - time: "13:00–13:30"
-  event: "Invited talk: Aviral Kumar (virtual)"
+  event: "Invited talk by Aviral Kumar (virtual)"
   type: talk
 - time: "13:30–14:00"
-  event: "Invited talk: Yujin Tang"
+  event: "Invited talk by Yujin Tang"
   type: talk
 - time: "14:00–14:30"
-  event: "Invited talk: Na (Lina) Li (virtual)"
+  event: "Invited talk by Na (Lina) Li (virtual)"
   type: talk
 - time: "14:30–14:45"
   event: "Coffee break"
@@ -41,14 +48,21 @@
   event: "Panel discussion"
   type: session
 - time: "15:30–16:00"
-  event: "Oral papers × 2"
+  event: "Oral presentation 2"
   type: session
+  papers:
+    - title: "Asymmetric On-Policy Distillation Learns In-Context Exploration"
+      authors: "Sriyash Poddar, Yanda Bao, Jacob Krantz, Matthew Chang, Xavier Puig, Roozbeh Mottaghi, Natasha Jaques, Abhishek Gupta"
+      url: "https://openreview.net/forum?id=KsTcTRgb8d"
+    - title: "Why Do LLM Agents Fail to Explore New Environments? A World-Modeling Perspective"
+      authors: "Shiqi Chen, Tongyao Zhu, Zian Wang, Jinghan Zhang, Kangrui Wang, Siyang Gao, Teng Xiao, Yee Whye Teh, Junxian He, Manling Li"
+      url: "https://openreview.net/forum?id=7ebKuWePGh"
 - time: "16:00–16:05"
-  event: "Awards"
+  event: "Best paper awards"
   type: session
 - time: "16:05–16:50"
   event: "Poster session 2"
   type: session
 - time: "16:50–17:00"
-  event: "Closing remarks"
+  event: "Closing remarks & best poster awards"
   type: break
