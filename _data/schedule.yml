@@ -8,7 +8,7 @@
   event: "Invited talk: Adam White"
   type: talk
 - time: "9:40–10:10"
-  event: "Oral presentations 1"
+  event: "Oral papers × 2"
   type: session
 - time: "10:10–10:30"
   event: "Coffee break"
@@ -20,29 +20,35 @@
   event: "Invited talk: Fabio Ramos"
   type: talk
 - time: "11:30–12:15"
-  event: "Poster session 1"
+  event: "Poster session 1 + coffee break"
   type: session
-- time: "12:15–13:15"
+- time: "12:15–13:00"
   event: "Lunch break"
   type: break
-- time: "13:15–13:45"
+- time: "13:00–13:30"
   event: "Invited talk: Aviral Kumar (virtual)"
   type: talk
-- time: "13:45–14:15"
-  event: "Invited talk: Na Li (virtual)"
-  type: talk
-- time: "14:15–15:00"
-  event: "Poster session 2"
-  type: session
-- time: "15:00–15:20"
-  event: "Coffee break"
-  type: break
-- time: "15:20–15:50"
-  event: "Oral presentations 2"
-  type: session
-- time: "15:50–16:20"
+- time: "13:30–14:00"
   event: "Invited talk: Yujin Tang"
   type: talk
-- time: "16:20–17:00"
+- time: "14:00–14:30"
+  event: "Invited talk: Na (Lina) Li (virtual)"
+  type: talk
+- time: "14:30–14:45"
+  event: "Coffee break"
+  type: break
+- time: "14:45–15:30"
   event: "Panel discussion"
   type: session
+- time: "15:30–16:00"
+  event: "Oral papers × 2"
+  type: session
+- time: "16:00–16:05"
+  event: "Awards"
+  type: session
+- time: "16:05–16:50"
+  event: "Poster session 2"
+  type: session
+- time: "16:50–17:00"
+  event: "Closing remarks"
+  type: break
