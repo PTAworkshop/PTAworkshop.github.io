@@ -1019,11 +1019,28 @@ a.paper-title:hover { color: #60a5fa; }
 .footer-inner {
   max-width: var(--page-width);
   margin: 0 auto;
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
   align-items: center;
-  gap: 16px;
+  gap: 24px;
+}
+.footer-contact { text-align: right; }
+.footer-sponsor {
+  text-align: center;
+  max-width: 320px;
+}
+.footer-sponsor-label {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #f1f5f9;
+  margin-bottom: 6px;
+}
+.footer-sponsor p {
+  font-size: 14px;
+  line-height: 1.5;
+  color: #cbd5e1;
 }
 .footer-inner a {
   color: #cbd5e1;
@@ -1038,5 +1055,7 @@ a.paper-title:hover { color: #60a5fa; }
 @media (max-width: 640px) {
   .nav { justify-content: center; text-align: center; }
   .nav-links { justify-content: center; }
-  .footer-inner { flex-direction: column; text-align: center; }
+  .footer-inner { grid-template-columns: 1fr; text-align: center; }
+  .footer-contact { text-align: center; }
+  .footer-sponsor { max-width: none; }
 }
