@@ -1030,17 +1030,21 @@ a.paper-title:hover { color: #60a5fa; }
   max-width: 320px;
 }
 .footer-sponsor-label {
-  font-size: 13px;
-  font-weight: 700;
-  letter-spacing: 0.06em;
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
   text-transform: uppercase;
-  color: #f1f5f9;
+  color: #fbbf24;
   margin-bottom: 6px;
 }
 .footer-sponsor p {
   font-size: 14px;
   line-height: 1.5;
   color: #cbd5e1;
+}
+.footer-sponsor-name {
+  color: #fbbf24;
+  font-weight: 700;
 }
 .footer-inner a {
   color: #cbd5e1;
