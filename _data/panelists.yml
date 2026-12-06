@@ -1,0 +1,14 @@
+- name: "Yujin Tang"
+  affiliation: "Sakana AI"
+  url: "https://lerrytang.github.io/"
+  image: /assets/images/panelists/Yujin.jpg
+
+- name: "Martha White"
+  affiliation: "University of Alberta / RLCore"
+  url: "https://marthawhite.ca/"
+  image: /assets/images/panelists/Martha.png
+
+- name: "Yilun Du"
+  affiliation: "Harvard University"
+  url: "https://yilundu.github.io/"
+  image: /assets/images/panelists/Yilun.jpg

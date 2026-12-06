@@ -53,6 +53,31 @@ description: >-
   </div>
 </section>
 
+<section class="section" id="panel-questions">
+  <div class="container">
+    <h2>Ask Our Panelists</h2>
+    <div class="divider left"></div>
+    <div class="section-body">
+      <p>
+        Have a question for our panelists? We invite workshop participants to submit questions and contribute to the panel discussion.
+      </p>
+      <p>
+        Whether it's about emerging research directions, open challenges, or the future of representation learning and decision-making, we'd love to hear your thoughts and questions!
+      </p>
+      <a class="btn btn-primary" href="https://forms.gle/cee1wFb7ctSe6MDP7" target="_blank" rel="noopener noreferrer">Ask a question <span aria-hidden="true">&rarr;</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="panelists">
+  <div class="container">
+    <h2>Panelists</h2>
+    <div class="divider left"></div>
+    {% include people-grid.html people=site.data.panelists %}
+    <a class="section-cta" href="{{ '/panelists.html' | relative_url }}">View all panelists <span class="arrow">&rarr;</span></a>
+  </div>
+</section>
+
 <section class="section">
   <div class="container">
     <h2>Workshop Description</h2>
@@ -93,20 +118,6 @@ description: >-
     <div class="divider left"></div>
     {% include people-grid.html people=site.data.speakers %}
     <a class="section-cta" href="{{ '/speakers.html' | relative_url }}">View all speakers <span class="arrow">&rarr;</span></a>
-  </div>
-</section>
-
-<section class="section" id="panel-questions">
-  <div class="container">
-    <h2>Ask the panelists a question</h2>
-    <div class="divider left"></div>
-    <div class="section-body">
-      <p>
-        Send a question for the panel discussion on December 12.
-        The organizing team will review submissions before the session.
-      </p>
-      <a class="btn btn-primary" href="https://forms.gle/cee1wFb7ctSe6MDP7" target="_blank" rel="noopener noreferrer">Ask a question <span aria-hidden="true">&rarr;</span></a>
-    </div>
   </div>
 </section>
 
@@ -151,6 +162,10 @@ description: >-
       <a class="quick-link-card" href="{{ '/speakers.html' | relative_url }}">
         <h3>Invited Speakers <span class="arrow">&rarr;</span></h3>
         <p>Meet the researchers presenting this year.</p>
+      </a>
+      <a class="quick-link-card" href="{{ '/panelists.html' | relative_url }}">
+        <h3>Panelists <span class="arrow">&rarr;</span></h3>
+        <p>The researchers joining the panel discussion.</p>
       </a>
       <a class="quick-link-card" href="{{ '/organizers.html' | relative_url }}">
         <h3>Organizers <span class="arrow">&rarr;</span></h3>
