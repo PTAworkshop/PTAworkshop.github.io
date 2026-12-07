@@ -1037,6 +1037,11 @@ a.paper-title:hover { color: #60a5fa; }
   color: #fbbf24;
   margin-bottom: 6px;
 }
+.footer-sponsor-logo {
+  height: 44px;
+  width: auto;
+  margin: 10px auto 12px;
+}
 .footer-sponsor p {
   font-size: 14px;
   line-height: 1.5;
