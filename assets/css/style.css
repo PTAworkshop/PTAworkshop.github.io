@@ -1026,22 +1026,21 @@ a.paper-title:hover { color: #60a5fa; }
 }
 .footer-contact { text-align: right; }
 .footer-sponsor {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 14px;
+  text-align: center;
+  max-width: 320px;
 }
 .footer-sponsor-label {
-  font-size: 13px;
-  font-weight: 700;
-  letter-spacing: 0.08em;
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
   text-transform: uppercase;
   color: #fbbf24;
-  white-space: nowrap;
+  margin-bottom: 6px;
 }
 .footer-sponsor-logo {
-  height: 36px;
+  height: 44px;
   width: auto;
+  margin: 10px auto 0;
 }
 .footer-inner a {
   color: #cbd5e1;
@@ -1058,4 +1057,5 @@ a.paper-title:hover { color: #60a5fa; }
   .nav-links { justify-content: center; }
   .footer-inner { grid-template-columns: 1fr; text-align: center; }
   .footer-contact { text-align: center; }
+  .footer-sponsor { max-width: none; }
 }
