@@ -3,9 +3,11 @@
   type: break
 - time: "8:40–9:10"
   event: "Invited talk by Sherry Yang"
+  title: "Building Scalable Action Priors for Robotic Agents"
   type: talk
 - time: "9:10–9:40"
   event: "Invited talk by Adam White"
+  title: "What makes a pretrained representation useful for a new goal?"
   type: talk
 - time: "9:40–10:10"
   event: "Oral presentation 1"
@@ -17,14 +19,19 @@
     - title: "Adaptive Behavioral Foundation Models: Continual Training from Reward-Free Experience"
       authors: "Akash Karthikeyan, Tianwei Ni, Pierre-Luc Bacon"
       url: "https://openreview.net/forum?id=lLKfab1jom"
-- time: "10:10–10:30"
+- time: "10:10–10:20"
+  event: "Best paper award ceremony"
+  type: break
+- time: "10:20–10:30"
   event: "Coffee break"
   type: break
 - time: "10:30–11:00"
   event: "Invited talk by Benjamin Eysenbach (virtual)"
+  title: "Seeing like an (Empowered) Agent"
   type: talk
 - time: "11:00–11:30"
   event: "Invited talk by Fabio Ramos"
+  title: "Building Efficient Agents by Generalizing Task and Motion Planning Systems"
   type: talk
 - time: "11:30–12:15"
   event: "Poster session 1 + coffee break"
@@ -34,12 +41,15 @@
   type: break
 - time: "13:00–13:30"
   event: "Invited talk by Aviral Kumar (virtual)"
+  title: "Self Pretraining for Self-Improvement"
   type: talk
 - time: "13:30–14:00"
   event: "Invited talk by Yujin Tang"
+  title: "Making Foundation Models Act: Orchestration and Self-Improvement"
   type: talk
 - time: "14:00–14:30"
   event: "Invited talk by Na (Lina) Li (virtual)"
+  title: "Representation-based reinforcement learning and agentic systems for physical AI"
   type: talk
 - time: "14:30–14:45"
   event: "Coffee break"
@@ -57,9 +67,6 @@
     - title: "Why Do LLM Agents Fail to Explore New Environments? A World-Modeling Perspective"
       authors: "Shiqi Chen, Tongyao Zhu, Zian Wang, Jinghan Zhang, Kangrui Wang, Siyang Gao, Teng Xiao, Yee Whye Teh, Junxian He, Manling Li"
       url: "https://openreview.net/forum?id=7ebKuWePGh"
-- time: "16:00–16:05"
-  event: "Best paper awards"
-  type: break
 - time: "16:05–16:50"
   event: "Poster session 2"
   type: session

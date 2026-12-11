@@ -22,10 +22,11 @@ description: Full-day program for the PTA @ NeurIPS 2026 workshop.
       </thead>
       <tbody>
         {% for item in site.data.schedule %}
-        <tr class="{{ item.type }}{% if item.papers %} has-papers{% endif %}">
+        <tr class="{{ item.type }}{% if item.papers %} has-papers{% endif %}{% if item.title %} has-title{% endif %}">
           <td class="col-time">{{ item.time }}</td>
           <td>
             {{ item.event }}
+            {% if item.title %}<span class="schedule-talk-title">{{ item.title }}</span>{% endif %}
             {% if item.papers %}
             <ul class="schedule-papers">
               {% for paper in item.papers %}
