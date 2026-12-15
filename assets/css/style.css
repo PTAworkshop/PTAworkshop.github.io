@@ -748,25 +748,43 @@ a.schedule-paper-title:hover { text-decoration: underline; text-underline-offset
 }
 .awards-announcement h2 {
   font-size: clamp(20px, 2.4vw, 26px);
+  margin-bottom: 4px;
+}
+.awards-group { margin-top: 18px; }
+.awards-group h3 {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #b45309;
   margin-bottom: 8px;
 }
-.awards-announcement p:not(.awards-kicker) {
-  font-size: 15px;
-  line-height: 1.7;
-  color: #334155;
-  margin-top: 10px;
+.awards-winners {
+  list-style: none;
+  margin: 0;
+  padding: 0;
   max-width: 760px;
 }
-.awards-list {
-  margin: 12px 0 4px;
-  padding-left: 1.25em;
-  max-width: 760px;
-  color: #334155;
-  font-size: 15px;
-  line-height: 1.7;
+.awards-winners li + li { margin-top: 12px; }
+.awards-winners a {
+  font-size: 15.5px;
+  font-weight: 600;
+  line-height: 1.45;
+  color: #0f172a;
+  text-decoration: none;
 }
-.awards-list li + li { margin-top: 6px; }
-.awards-list strong { font-weight: 700; color: #0f172a; }
+.awards-winners a:hover {
+  color: #b45309;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.awards-authors {
+  display: block;
+  margin-top: 2px;
+  font-size: 14px;
+  line-height: 1.45;
+  color: #475569;
+}
 .paper-search {
   position: relative;
   margin-bottom: 40px;
@@ -835,6 +853,12 @@ a.schedule-paper-title:hover { text-decoration: underline; text-underline-offset
 .paper-card-oral:hover {
   border-left-color: #f59e0b;
 }
+.paper-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 10px;
+}
 .paper-tag {
   display: inline-block;
   background: rgba(245,158,11,0.15);
@@ -846,7 +870,6 @@ a.schedule-paper-title:hover { text-decoration: underline; text-underline-offset
   text-transform: uppercase;
   padding: 3px 10px;
   border-radius: 999px;
-  margin-bottom: 10px;
 }
 .paper-title {
   font-size: 17px;

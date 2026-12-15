@@ -82,6 +82,7 @@
   url: "https://openreview.net/forum?id=dftEqlt7a6"
   session: "Poster session 1"
   oral: true
+  award: "Best Poster"
 - title: "Task-Aware Conformal State Estimation for Reliable Robotic Planning"
   authors: "Guy Azran, David Dovrat, Sarah Keren"
   url: "https://openreview.net/forum?id=A47WEEozej"
@@ -207,6 +208,7 @@
   url: "https://openreview.net/forum?id=lLKfab1jom"
   session: "Poster session 2"
   oral: true
+  award: "Best Paper"
 - title: "Making Pretrained CFD Surrogates Steerable: Sparse Representations for Test-Time Phase Synchronization"
   authors: "Yeping Hu, Ruben Glatt, Shusen Liu"
   url: "https://openreview.net/forum?id=b3BEwV8ymw"
@@ -236,6 +238,7 @@
   url: "https://openreview.net/forum?id=KsTcTRgb8d"
   session: "Poster session 2"
   oral: true
+  award: "Best Paper"
 - title: "Sparse Value of Continued Inference: Learning Adaptive LLM Computation"
   authors: "Ansh Kumar"
   url: "https://openreview.net/forum?id=WQl3O2tMzW"
@@ -244,6 +247,7 @@
   authors: "Nathan Li, Daniel Yang, Charles Y. Zhang"
   url: "https://openreview.net/forum?id=CyI69aPqdB"
   session: "Poster session 2"
+  award: "Best Poster"
 - title: "HydraMARL: Isolating the Parameter-Sharing Spectrum in Multi-Agent RL"
   authors: "Robin Holzinger, Riccardo Colletti"
   url: "https://openreview.net/forum?id=1eJH5gS9lu"

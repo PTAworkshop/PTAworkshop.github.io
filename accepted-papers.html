@@ -13,16 +13,36 @@ description: Papers accepted to the PTA @ NeurIPS 2026 workshop.
 
 <div class="container page-content">
   <aside class="awards-announcement">
-    <p class="awards-kicker">Announcement</p>
+    <p class="awards-kicker">Awards</p>
     <h2>Best Paper and Best Poster Awards</h2>
-    <p>We are excited to announce that the PTA Workshop will feature the following awards to recognize outstanding research and presentations:</p>
-    <ul class="awards-list">
-      <li><strong>Best Paper Award</strong> — selected by the workshop organizers.</li>
-      <li><strong>Best Paper Award (Runner-up)</strong> — selected by the workshop organizers.</li>
-      <li><strong>Two Best Poster Awards</strong> (one per poster session) — voted on by workshop participants.</li>
-    </ul>
-    <p>We encourage all attendees to actively engage with the presentations, discuss the research with authors, and vote for their favorite posters.</p>
-    <p>Voting instructions will be provided at the workshop, and all award winners will be announced during the afternoon session.</p>
+
+    <div class="awards-group">
+      <h3>Best Paper Awards</h3>
+      <ul class="awards-winners">
+        <li>
+          <a href="https://openreview.net/forum?id=lLKfab1jom" target="_blank" rel="noopener">Adaptive Behavioral Foundation Models: Continual Training from Reward-Free Experience</a>
+          <span class="awards-authors">Akash Karthikeyan, Tianwei Ni, Pierre-Luc Bacon</span>
+        </li>
+        <li>
+          <a href="https://openreview.net/forum?id=KsTcTRgb8d" target="_blank" rel="noopener">Asymmetric On-Policy Distillation Learns In-Context Exploration</a>
+          <span class="awards-authors">Sriyash Poddar, Yanda Bao, Jacob Krantz, Matthew Chang, Xavier Puig, Roozbeh Mottaghi, Natasha Jaques, Abhishek Gupta</span>
+        </li>
+      </ul>
+    </div>
+
+    <div class="awards-group">
+      <h3>Best Poster Awards</h3>
+      <ul class="awards-winners">
+        <li>
+          <a href="https://openreview.net/forum?id=dftEqlt7a6" target="_blank" rel="noopener">Task Inference Beyond Least Squares in Behavioral Foundation Model</a>
+          <span class="awards-authors">Kuan-Hsun Tu, Chien-Sheng Chiang, Hsin-Wei Chen, Tsung-Wei Ke</span>
+        </li>
+        <li>
+          <a href="https://openreview.net/forum?id=CyI69aPqdB" target="_blank" rel="noopener">Beyond Action Repeat: Characterizing the Precision-Horizon Tradeoff and Internalizing Temporal Resolution in Skill Discover</a>
+          <span class="awards-authors">Nathan Li, Daniel Yang, Charles Y. Zhang</span>
+        </li>
+      </ul>
+    </div>
   </aside>
 
   <div class="paper-search">
@@ -46,7 +66,14 @@ description: Papers accepted to the PTA @ NeurIPS 2026 workshop.
         {% endif %}
         {% if show_paper %}
         <li class="paper-card{% if session_name == 'Oral' %} paper-card-oral{% endif %}" data-search="{{ paper.title | append: ' ' | append: paper.authors | downcase | escape }}">
-          {% if paper.oral and session_name != "Oral" %}<span class="paper-tag">Oral</span>{% endif %}
+          {% assign show_oral_tag = false %}
+          {% if paper.oral and session_name != "Oral" %}{% assign show_oral_tag = true %}{% endif %}
+          {% if paper.award or show_oral_tag %}
+          <div class="paper-tags">
+            {% if paper.award %}<span class="paper-tag">{{ paper.award }}</span>{% endif %}
+            {% if show_oral_tag %}<span class="paper-tag">Oral</span>{% endif %}
+          </div>
+          {% endif %}
           {% if paper.url %}
           <a class="paper-title" href="{{ paper.url }}" target="_blank" rel="noopener">{{ paper.title }}</a>
           {% else %}
